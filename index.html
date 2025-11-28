@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Наталья | Репетитор английского</title>
+  <style>
+    /* Общие стили */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #ffecd2, #fcb69f);
+      color: #2c3e50;
+      scroll-behavior: smooth;
+    }
+
+    /* Фиксированная навигация */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      z-index: 1000;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #e74c3c;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 0.5rem 1rem;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background: #ffeaa7;
+      color: #2d3436;
+    }
+
+    /* Секции */
+    section {
+      min-height: 100vh;
+      padding: 6rem 2rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+      color: #e74c3c;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+      color: #27ae60;
+    }
+
+    p {
+      font-size: 1.3rem;
+      max-width: 800px;
+      margin: 1rem auto;
+      line-height: 1.6;
+      color: #2c3e50;
+    }
+
+    .btn {
+      background: #27ae60;
+      color: white;
+      padding: 0.8rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.2rem;
+      margin-top: 1.5rem;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #219653;
+      transform: scale(1.05);
+    }
+
+    /* Секция 'О себе' */
+    #about {
+      background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+    }
+
+    /* Секция 'Услуги' */
+    #services {
+      background: linear-gradient(135deg, #d4fc79, #96e6a1);
+    }
+
+    /* Секция 'Контакты' */
+    #contact {
+      background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+    }
+
+    footer {
+      padding: 1.5rem;
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      font-size: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2.8rem; }
+      h2 { font-size: 2rem; }
+      p { font-size: 1.1rem; }
+      nav { gap: 1rem; padding: 1rem; }
+      nav a { font-size: 1rem; padding: 0.4rem 0.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Фиксированная навигация -->
+  <nav>
+    <a href="#home">Главная</a>
+    <a href="#about">Обо мне</a>
+    <a href="#services">Услуги</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+
+  <!-- Главная -->
+  <section id="home">
+    <h1>✨ Hello! I'm Наталья</h1>
+    <p>Сертифицированный репетитор английского языка с 8-летним опытом. Помогаю ученикам говорить свободно, сдать экзамены и раскрыть свой потенциал!</p>
+    <a href="#contact" class="btn">Записаться на пробный урок</a>
+  </section>
+
+  <!-- Обо мне -->
+  <section id="about">
+    <h2>📚 Обо мне</h2>
+    <p>Я выпускница МГЛУ, прошла обучение по методике CELTA. Мои ученики сдают IELTS на 7.0+, успешно поступают в вузы и уверенно общаются на английском в путешествиях и работе.</p>
+    <p>Мои уроки — это не зубрёжка, а живое общение, игры, фильмы и радость от языка!</p>
+  </section>
+
+  <!-- Услуги -->
+  <section id="services">
+    <h2>🎯 Мои услуги</h2>
+    <p><strong>• Индивидуальные уроки</strong> — под твои цели: разговорная речь, грамматика, подготовка к ЕГЭ/IELTS/TOEFL</p>
+    <p><strong>• Группы для детей (6–12 лет)</strong> — весело, играючи, с мультфильмами и песнями</p>
+    <p><strong>• Бизнес-английский</strong> — для встреч, презентаций и деловой переписки</p>
+    <p>Пробный урок — <strong>бесплатно</strong>! 45 минут — и ты узнаешь свой уровень и план обучения.</p>
+  </section>
+
+  <!-- Контакты -->
+  <section id="contact">
+    <h2>💌 Свяжись со мной!</h2>
+    <p>Пиши в WhatsApp: <strong>+7 (999) 123-45-67</strong></p>
+    <p>Или на email: <strong>natalya.learn.english@email.com</strong></p>
+    <p>Работаю онлайн (Zoom, Skype) и офлайн в центре Москвы.</p>
+    <a href="https://wa.me/79991234567" target="_blank" class="btn">Написать в WhatsApp</a>
+  </section>
+
+  <footer>
+    &copy; 2025 Наталья — репетитор английского языка. Все права защищены.
+  </footer>
+
+</body>
+</html>
